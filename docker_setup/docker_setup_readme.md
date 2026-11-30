@@ -97,6 +97,14 @@ Your terminal prompt will change. You are now "inside" the Docker container and 
 Step 3: Do Your Work
 Inside the container, you can now compile and run your code just as you would on a standard Linux machine.
 
+To build and run the Week 1 fractions tests inside the container:
+
+```bash
+cd /workspace/week1/fractions
+make
+./bin/test
+```
+
 Step 4: Exit the Container
 When you are done, just type exit to leave the container.
 

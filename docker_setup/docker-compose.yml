@@ -6,6 +6,7 @@ services:
     container_name: eep520
     volumes:
       - ./:/workspace # ./workspace:/workspace
+      - ../week1:/workspace/week1
     working_dir: /workspace
     stdin_open: true
     tty: true
