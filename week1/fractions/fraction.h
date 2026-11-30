@@ -6,7 +6,7 @@
 /*! \breif Fraction object and method definitions
  *
  *  A fraction object is a struct with a numerator, denoted num, and
- *  a denominator, denoted den. Varions Methods that take fractions and return 
+ *  a denominator, denoted den. Varions Methods that take fractions and return
  *  fractions do arithmetical operations on them.
  */
 typedef struct {
@@ -14,7 +14,7 @@ typedef struct {
     int den;
 } Fraction;
 
-/*! Add two fractions together
+/*! Add two fractions together, keeping their denominator when it is shared.
  *  \param a The first summand
  *  \param b The second summand
  */
