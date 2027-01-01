@@ -9,7 +9,7 @@ Modern embedded systems programming starts with the hardware and extends all the
 - **Instructor**: Gokul Nathan (gokuln@uw.edu)
     - Office hour: By Appointment
 - **Teaching Assistant**:
-    - Armagan Er cutecat@uw.edu 
+    - Ruoke Zhang cutecat@uw.edu 
     - Office hours: see canvas
 
 Today
